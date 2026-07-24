@@ -1,0 +1,2 @@
+参考D:\telink\tc_ble_single_sdk-V3.4.2.8_Patch_0001 (1)\tc_ble_single_sdk-V3.4.2.8_Patch_0001 (1)\tc_ble_single_sdk-V3.4.2.8_Patch_0001\tc_ble_single_sdk\vendor\ble_sample这个工程，特别是sif_send.c，直接阅读sif_send_data_handle相关函数逻辑，需要使用comm tool的pc13实现接受bms
+的sif_send_data_handle一线通信号并解析，comm tool的配套上位机增加一线通模式，实现协议中各种数据显示。一线通具体电路你先不用管，先只通过pc13处理bms的一线通逻辑信号，保证通讯稳定、可靠
